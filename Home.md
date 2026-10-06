@@ -1,1 +1,1 @@
-Welcome to the age wiki!
+This wiki will only manage ADR
